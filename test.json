@@ -1,0 +1,767 @@
+{
+  "title": "Accueil - Dem'Anjou",
+  "type": "page",
+  "version": "0.4",
+  "page_settings": {
+    "post_title": "Accueil - Dem'Anjou Déménagement Angers",
+    "post_status": "publish"
+  },
+  "content": [
+    {
+      "elType": "section",
+      "settings": {
+        "layout": "full_width",
+        "min_height": { "size": 85, "unit": "vh" },
+        "background_background": "classic",
+        "background_color": "#111111",
+        "background_overlay_color": "rgba(0,0,0,0.6)",
+        "padding": { "top": "100", "bottom": "100", "left": "40", "right": "40", "unit": "px" }
+      },
+      "elements": [
+        {
+          "elType": "column",
+          "settings": { "_column_size": 60 },
+          "elements": [
+            {
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<span style=\"display:inline-block;border:1px solid rgba(196,30,30,0.3);background:rgba(196,30,30,0.1);padding:6px 16px;border-radius:50px;font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:2px;color:#C41E1E;\">Groupe R.BERTON</span>"
+              }
+            },
+            {
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "Dem<span style=\"color:#C41E1E\">'</span>Anjou : faites appel à un expert pour votre déménagement à Angers en Maine et Loire",
+                "header_size": "h1",
+                "title_color": "#FFFFFF",
+                "typography_font_family": "Plus Jakarta Sans",
+                "typography_font_size": { "size": 48, "unit": "px" },
+                "typography_font_weight": "800"
+              }
+            },
+            {
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "Les services d'un déménageur professionnel à Angers en Maine et Loire",
+                "header_size": "h2",
+                "title_color": "rgba(255,255,255,0.9)",
+                "typography_font_size": { "size": 24, "unit": "px" },
+                "typography_font_weight": "600"
+              }
+            },
+            {
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p style=\"color:rgba(255,255,255,0.7);line-height:1.8;\">Afin de réaliser <strong style=\"color:rgba(255,255,255,0.9)\">votre déménagement à Angers dans les meilleures conditions</strong>, <strong style=\"color:rgba(255,255,255,0.9)\">Dem'Anjou</strong> vous accompagne dans votre projet. Située dans le Maine-et-Loire, notre agence vous propose différents niveaux d'intervention pour s'adapter à vos besoins. Profitez également de prestations supplémentaires, comme la location d'un garde-meuble ou d'un service de self-stockage.</p>"
+              }
+            },
+            {
+              "elType": "widget",
+              "widgetType": "button",
+              "settings": {
+                "text": "Demandez un devis gratuit",
+                "link": { "url": "#devis" },
+                "background_color": "#C41E1E",
+                "border_radius": { "size": 8, "unit": "px" },
+                "typography_font_size": { "size": 16, "unit": "px" }
+              }
+            },
+            {
+              "elType": "widget",
+              "widgetType": "button",
+              "settings": {
+                "text": "Découvrir nos services",
+                "link": { "url": "#services" },
+                "button_type": "default",
+                "background_color": "transparent",
+                "border_border": "solid",
+                "border_color": "rgba(255,255,255,0.2)",
+                "text_color": "#FFFFFF"
+              }
+            }
+          ]
+        },
+        {
+          "elType": "column",
+          "settings": { "_column_size": 40 },
+          "elements": []
+        }
+      ]
+    },
+    {
+      "elType": "section",
+      "settings": {
+        "background_color": "#F1F0EE",
+        "padding": { "top": "80", "bottom": "80", "unit": "px" }
+      },
+      "elements": [
+        {
+          "elType": "column",
+          "settings": { "_column_size": 100 },
+          "elements": [
+            {
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "Demandez votre devis !",
+                "header_size": "h2",
+                "align": "center",
+                "typography_font_size": { "size": 36, "unit": "px" },
+                "typography_font_weight": "700"
+              }
+            },
+            {
+              "elType": "widget",
+              "widgetType": "form",
+              "settings": {
+                "form_name": "Devis Déménagement",
+                "form_fields": [
+                  { "field_type": "text", "field_label": "Ville de départ", "required": "yes", "width": "50" },
+                  { "field_type": "text", "field_label": "Ville d'arrivée", "required": "yes", "width": "50" },
+                  { "field_type": "text", "field_label": "Code Postal de départ", "required": "yes", "width": "50" },
+                  { "field_type": "text", "field_label": "Code Postal d'arrivée", "required": "yes", "width": "50" },
+                  {
+                    "field_type": "select",
+                    "field_label": "Vous souhaitez",
+                    "required": "yes",
+                    "width": "50",
+                    "field_options": "Recevoir un devis|Obtenir des renseignements avec un conseiller|Autre"
+                  },
+                  {
+                    "field_type": "select",
+                    "field_label": "Type de Déménagement",
+                    "required": "yes",
+                    "width": "50",
+                    "field_options": "Un studio < 20 m²|Un T1 - 20 à 40 m²|Un T2 - 40 à 60 m²|Un T3 - 60 à 80 m²|Un T4 - 80 à 100 m²|Un T5 - 100 à 200 m²|Un T6 - 200 m² et plus|Un box de stockage|Quelques meubles|Un piano droit"
+                  },
+                  { "field_type": "date", "field_label": "Date de déménagement", "required": "yes", "width": "50" },
+                  { "field_type": "text", "field_label": "Nom et Prénom", "required": "yes", "width": "50" },
+                  { "field_type": "tel", "field_label": "Téléphone", "required": "yes", "width": "50" },
+                  { "field_type": "email", "field_label": "Adresse Email", "required": "yes", "width": "50" },
+                  { "field_type": "textarea", "field_label": "Message", "required": "no", "width": "100", "rows": 4 }
+                ],
+                "button_text": "Envoyer",
+                "button_background_color": "#C41E1E"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "elType": "section",
+      "settings": {
+        "background_color": "#FFFFFF",
+        "padding": { "top": "80", "bottom": "80", "unit": "px" }
+      },
+      "elements": [
+        {
+          "elType": "column",
+          "settings": { "_column_size": 100 },
+          "elements": [
+            {
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "Nos services",
+                "header_size": "h2",
+                "align": "center",
+                "typography_font_size": { "size": 36, "unit": "px" },
+                "typography_font_weight": "700"
+              }
+            },
+            {
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p style=\"text-align:center;color:#64748B;\">Des solutions complètes pour votre déménagement à Angers</p>"
+              }
+            }
+          ]
+        },
+        {
+          "elType": "column",
+          "settings": { "_column_size": 33 },
+          "elements": [
+            {
+              "elType": "widget",
+              "widgetType": "icon-box",
+              "settings": {
+                "selected_icon": { "library": "fa-solid", "value": "fas fa-truck" },
+                "title_text": "Déménagement national & international",
+                "description_text": "Dem'Anjou assure vos déménagements partout en France et à l'international avec professionnalisme et soin."
+              }
+            }
+          ]
+        },
+        {
+          "elType": "column",
+          "settings": { "_column_size": 33 },
+          "elements": [
+            {
+              "elType": "widget",
+              "widgetType": "icon-box",
+              "settings": {
+                "selected_icon": { "library": "fa-solid", "value": "fas fa-file-alt" },
+                "title_text": "Devis en ligne gratuit",
+                "description_text": "Obtenez une estimation rapide et gratuite pour votre projet de déménagement à Angers en Maine et Loire."
+              }
+            }
+          ]
+        },
+        {
+          "elType": "column",
+          "settings": { "_column_size": 33 },
+          "elements": [
+            {
+              "elType": "widget",
+              "widgetType": "icon-box",
+              "settings": {
+                "selected_icon": { "library": "fa-solid", "value": "fas fa-award" },
+                "title_text": "Certification et Garantie",
+                "description_text": "Certifié ISO 9001 et ISO 14001, nous garantissons qualité et respect de l'environnement dans toutes nos prestations."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "elType": "section",
+      "settings": {
+        "background_color": "#FFFFFF",
+        "padding": { "top": "80", "bottom": "80", "unit": "px" }
+      },
+      "elements": [
+        {
+          "elType": "column",
+          "settings": { "_column_size": 50 },
+          "elements": [
+            {
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "Des services de déménagement sur mesure avec le savoir-faire Dem'Anjou",
+                "header_size": "h2",
+                "typography_font_size": { "size": 36, "unit": "px" },
+                "typography_font_weight": "700"
+              }
+            },
+            {
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p style=\"color:#64748B;line-height:1.8;\">Un déménagement à Angers en Maine et Loire, comme ailleurs, nécessite une excellente organisation. Pour ce faire, un expert se déplace à votre domicile afin de déterminer vos besoins et estimer le volume des biens à transporter. Tout en considérant le temps de main-d'œuvre, ce premier contact permet de cibler au mieux les moyens à mettre en œuvre et de satisfaire à vos attentes.</p>"
+              }
+            }
+          ]
+        },
+        {
+          "elType": "column",
+          "settings": { "_column_size": 50 },
+          "elements": [
+            {
+              "elType": "widget",
+              "widgetType": "image",
+              "settings": {
+                "image": { "url": "" },
+                "_element_custom_css": "background:#F1F0EE;border-radius:16px;min-height:300px;display:flex;align-items:center;justify-content:center;"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "elType": "section",
+      "settings": {
+        "background_color": "#F1F0EE",
+        "padding": { "top": "80", "bottom": "80", "unit": "px" }
+      },
+      "elements": [
+        {
+          "elType": "column",
+          "settings": { "_column_size": 100 },
+          "elements": [
+            {
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "Nos formules",
+                "header_size": "h2",
+                "align": "center",
+                "typography_font_size": { "size": 36, "unit": "px" },
+                "typography_font_weight": "700"
+              }
+            },
+            {
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p style=\"text-align:center;color:#64748B;\"><strong>Dem'Anjou</strong> met à votre disposition différentes formules de prestations</p>"
+              }
+            }
+          ]
+        },
+        {
+          "elType": "column",
+          "settings": { "_column_size": 33 },
+          "elements": [
+            {
+              "elType": "widget",
+              "widgetType": "price-table",
+              "settings": {
+                "heading": "Eco",
+                "sub_heading": "",
+                "features_list": [
+                  { "item_text": "Prise en charge du transport de vos effets personnels." }
+                ],
+                "button_text": "Demandez un devis",
+                "button_url": { "url": "#devis" }
+              }
+            }
+          ]
+        },
+        {
+          "elType": "column",
+          "settings": { "_column_size": 33 },
+          "elements": [
+            {
+              "elType": "widget",
+              "widgetType": "price-table",
+              "settings": {
+                "heading": "Classique",
+                "sub_heading": "Recommandée",
+                "ribbon_title": "Recommandée",
+                "show_ribbon": "yes",
+                "features_list": [
+                  { "item_text": "Gestion des objets fragiles et manutention liée aux pièces de mobilier." }
+                ],
+                "button_text": "Demandez un devis",
+                "button_url": { "url": "#devis" },
+                "button_background_color": "#C41E1E"
+              }
+            }
+          ]
+        },
+        {
+          "elType": "column",
+          "settings": { "_column_size": 33 },
+          "elements": [
+            {
+              "elType": "widget",
+              "widgetType": "price-table",
+              "settings": {
+                "heading": "Supérieur",
+                "sub_heading": "",
+                "features_list": [
+                  { "item_text": "Services d'emballage, de transport et de manutention supplémentaires." }
+                ],
+                "button_text": "Demandez un devis",
+                "button_url": { "url": "#devis" }
+              }
+            }
+          ]
+        },
+        {
+          "elType": "column",
+          "settings": { "_column_size": 100 },
+          "elements": [
+            {
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p style=\"text-align:center;color:#64748B;font-size:14px;line-height:1.8;\">Vous pouvez aussi vous tourner vers un <strong>déménagement partiel ou en groupage</strong> et ainsi faire des économies sur le transport. Autre solution possible : la location d'un camion avec chauffeur. Le volume du véhicule est également sélectionnable. Pour une prise de contact ou une <strong>demande de devis de déménagement à Angers en Maine et Loire</strong>, un formulaire en ligne est à votre disposition.</p>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "elType": "section",
+      "settings": {
+        "background_color": "#FFFFFF",
+        "padding": { "top": "80", "bottom": "80", "unit": "px" }
+      },
+      "elements": [
+        {
+          "elType": "column",
+          "settings": { "_column_size": 50, "content_position": "center" },
+          "elements": [
+            {
+              "elType": "widget",
+              "widgetType": "image",
+              "settings": {
+                "image": { "url": "" },
+                "_element_custom_css": "background:#F1F0EE;border-radius:16px;min-height:300px;"
+              }
+            }
+          ]
+        },
+        {
+          "elType": "column",
+          "settings": { "_column_size": 50 },
+          "elements": [
+            {
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "Devis déménagement Angers",
+                "header_size": "h2",
+                "typography_font_size": { "size": 36, "unit": "px" },
+                "typography_font_weight": "700"
+              }
+            },
+            {
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p style=\"color:#64748B;line-height:1.8;\">Pour votre <strong>devis de déménagement à Angers en Maine et Loire</strong>, faites confiance à des déménageurs professionnels qui prendront soin de vos meubles et effets personnels. Nous avons conçu des solutions de déménagement par cher qui s'adaptent à votre budget et au volume de biens que vous souhaitez transporter. Vous pourrez obtenir une estimation de votre tarif en quelques minutes.</p>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "elType": "section",
+      "settings": {
+        "background_color": "#FFFFFF",
+        "padding": { "top": "80", "bottom": "80", "unit": "px" }
+      },
+      "elements": [
+        {
+          "elType": "column",
+          "settings": { "_column_size": 50 },
+          "elements": [
+            {
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "Self-stockage à Angers",
+                "header_size": "h2",
+                "typography_font_size": { "size": 36, "unit": "px" },
+                "typography_font_weight": "700"
+              }
+            },
+            {
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p style=\"color:#64748B;line-height:1.8;\">Vous cherchez un <strong>service de self-stockage à Angers en Maine et Loire</strong> ? Dem'Anjou met à votre disposition des espaces de stockage sécurisés et accessibles. Que ce soit pour entreposer des affaires lors d'un déménagement, pendant des travaux ou simplement par manque de place, nos solutions s'adaptent à vos besoins.</p>"
+              }
+            },
+            {
+              "elType": "widget",
+              "widgetType": "icon-list",
+              "settings": {
+                "icon_list": [
+                  { "text": "Espaces de 2 à 50 m² disponibles", "selected_icon": { "value": "fas fa-check", "library": "fa-solid" } },
+                  { "text": "Accès 24h/24 et 7j/7", "selected_icon": { "value": "fas fa-check", "library": "fa-solid" } },
+                  { "text": "Surveillance et sécurité permanente", "selected_icon": { "value": "fas fa-check", "library": "fa-solid" } },
+                  { "text": "Contrats flexibles sans engagement", "selected_icon": { "value": "fas fa-check", "library": "fa-solid" } }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "elType": "column",
+          "settings": { "_column_size": 50 },
+          "elements": [
+            {
+              "elType": "widget",
+              "widgetType": "image",
+              "settings": {
+                "image": { "url": "" },
+                "_element_custom_css": "background:#F1F0EE;border-radius:16px;min-height:350px;"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "elType": "section",
+      "settings": {
+        "background_color": "#F1F0EE",
+        "padding": { "top": "80", "bottom": "80", "unit": "px" }
+      },
+      "elements": [
+        {
+          "elType": "column",
+          "settings": { "_column_size": 50 },
+          "elements": [
+            {
+              "elType": "widget",
+              "widgetType": "image",
+              "settings": {
+                "image": { "url": "" },
+                "_element_custom_css": "background:#FFFFFF;border-radius:16px;min-height:350px;"
+              }
+            }
+          ]
+        },
+        {
+          "elType": "column",
+          "settings": { "_column_size": 50 },
+          "elements": [
+            {
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "Garde-meuble à Angers",
+                "header_size": "h2",
+                "typography_font_size": { "size": 36, "unit": "px" },
+                "typography_font_weight": "700"
+              }
+            },
+            {
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p style=\"color:#64748B;line-height:1.8;\">Vous cherchez une solution de <strong>garde-meuble à Angers en Maine et Loire</strong> ? Dem'Anjou vous propose la location de garde-meubles sécurisés pour entreposer vos biens en toute sérénité. Nos espaces sont équipés de systèmes de télésurveillance et offrent un accès en libre-service pour une flexibilité maximale.</p>"
+              }
+            },
+            {
+              "elType": "widget",
+              "widgetType": "icon-list",
+              "settings": {
+                "icon_list": [
+                  { "text": "Télésurveillance 24h/24", "selected_icon": { "value": "fas fa-shield-alt", "library": "fa-solid" } },
+                  { "text": "Accès libre-service", "selected_icon": { "value": "fas fa-key", "library": "fa-solid" } },
+                  { "text": "Espaces propres et sécurisés", "selected_icon": { "value": "fas fa-warehouse", "library": "fa-solid" } },
+                  { "text": "Tarifs compétitifs", "selected_icon": { "value": "fas fa-euro-sign", "library": "fa-solid" } }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "elType": "section",
+      "settings": {
+        "background_color": "#F1F0EE",
+        "padding": { "top": "80", "bottom": "80", "unit": "px" }
+      },
+      "elements": [
+        {
+          "elType": "column",
+          "settings": { "_column_size": 100 },
+          "elements": [
+            {
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "Quels sont les principaux attraits de la ville d'Angers ?",
+                "header_size": "h2",
+                "typography_font_size": { "size": 36, "unit": "px" },
+                "typography_font_weight": "700"
+              }
+            },
+            {
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p style=\"color:#64748B;line-height:1.8;\">Finaliser votre déménagement à Angers, c'est aussi bien connaître votre ville d'accueil. La préfecture du Maine-et-Loire se distingue par sa qualité de vie et son dynamisme économique. À un peu plus d'une heure de la côte atlantique et de la région Grand-Ouest, celle qu'on surnomme la Ville verte développe de nombreux projets d'aménagements d'urbains :</p><ul><li>un nouveau quartier d'affaires à proximité de la gare d'Angers-Saint-Laud</li><li>une réhabilitation des berges de la Maine</li><li>une seconde ligne de tramway</li><li>le développement de la coulée verte pour végétaliser le centre-ville</li><li>la rénovation des quartiers Monplaisir et Belle-Beille.</li></ul>"
+              }
+            }
+          ]
+        },
+        {
+          "elType": "column",
+          "settings": { "_column_size": 50 },
+          "elements": [
+            {
+              "elType": "widget",
+              "widgetType": "icon-box",
+              "settings": {
+                "selected_icon": { "library": "fa-solid", "value": "fas fa-building" },
+                "title_text": "Un marché immobilier au beau fixe",
+                "description_text": "Côté immobilier, la ville présente une majorité d'appartements en logement collectif, soit environ 75 % du parc actuel. Le dernier quart propose des propriétés et des maisons individuelles. Dem'Anjou intervient pour des déménagements sur tout type de biens. À noter qu'Angers fait également partie du top 10 des villes étudiantes de France."
+              }
+            }
+          ]
+        },
+        {
+          "elType": "column",
+          "settings": { "_column_size": 50 },
+          "elements": [
+            {
+              "elType": "widget",
+              "widgetType": "icon-box",
+              "settings": {
+                "selected_icon": { "library": "fa-solid", "value": "fas fa-briefcase" },
+                "title_text": "Angers : une ville jeune aux multiples opportunités professionnelles",
+                "description_text": "La ville compte différents pôles d'excellence, comme l'horticulture (leader européen dans le domaine), l'électronique, la plasturgie, le design ou encore le développement de logiciels. Déménager à Angers permet donc de profiter d'un cadre de vie d'exception et de concrétiser ses ambitions de carrière."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "elType": "section",
+      "settings": {
+        "background_color": "#F1F0EE",
+        "padding": { "top": "40", "bottom": "80", "unit": "px" }
+      },
+      "elements": [
+        {
+          "elType": "column",
+          "settings": { "_column_size": 100 },
+          "elements": [
+            {
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "Quels sont les principaux services à connaître pour votre nouvelle vie à Angers ?",
+                "header_size": "h2",
+                "typography_font_size": { "size": 36, "unit": "px" },
+                "typography_font_weight": "700"
+              }
+            },
+            {
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p style=\"color:#64748B;line-height:1.8;\">Particulièrement accueillante, la ville d'Angers propose de nombreux services de proximité pour ses habitants, ainsi que pour les nouveaux arrivants. Votre déménageur à Angers peut éventuellement vous conseiller sur les principales adresses à connaître et ainsi simplifier votre intégration.</p>"
+              }
+            }
+          ]
+        },
+        {
+          "elType": "column",
+          "settings": { "_column_size": 50 },
+          "elements": [
+            {
+              "elType": "widget",
+              "widgetType": "icon-box",
+              "settings": {
+                "selected_icon": { "library": "fa-solid", "value": "fas fa-users" },
+                "title_text": "Quelles possibilités d'accompagnement pour les professionnels ?",
+                "description_text": "Qu'il s'agisse d'un projet de création, de reprise ou de développement, les entrepreneurs peuvent se tourner vers l'ALDEV (Angers Loire Développement). Cet organisme offre un accompagnement personnalisé pour toutes les questions liées à votre activité professionnelle : recrutement et formations, recherche de locaux, se familiariser avec l'économie angevine, devenir un acteur des réseaux professionnels de la ville. La municipalité est également en mesure d'accompagner les projets d'animation et de manifestation, notamment pour les commerces de proximité."
+              }
+            }
+          ]
+        },
+        {
+          "elType": "column",
+          "settings": { "_column_size": 50 },
+          "elements": [
+            {
+              "elType": "widget",
+              "widgetType": "icon-box",
+              "settings": {
+                "selected_icon": { "library": "fa-solid", "value": "fas fa-graduation-cap" },
+                "title_text": "Comment faciliter son intégration à Angers ?",
+                "description_text": "Dem'Anjou oriente aussi les particuliers vers les principaux services de la ville. Organiser mon déménagement à Angers, c'est s'attarder sur des adresses utiles. L'hôtel de ville se situe Boulevard de la résistance et de la déportation. La ville compte également différentes agences de la CAF pour l'accueil des familles et la réalisation des démarches administratives afférentes. La subdivision en une dizaine de quartiers administratifs favorise aussi l'implantation de services de proximité."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "elType": "section",
+      "settings": {
+        "background_color": "#111111",
+        "padding": { "top": "60", "bottom": "60", "unit": "px" }
+      },
+      "elements": [
+        {
+          "elType": "column",
+          "settings": { "_column_size": 33 },
+          "elements": [
+            {
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "Dem<span style=\"color:#C41E1E\">'</span>Anjou",
+                "header_size": "h3",
+                "title_color": "#FFFFFF",
+                "typography_font_size": { "size": 24, "unit": "px" },
+                "typography_font_weight": "700"
+              }
+            },
+            {
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p style=\"color:rgba(255,255,255,0.5);font-size:14px;\">Groupe R.BERTON<br/>Votre partenaire déménagement à Angers et en Maine-et-Loire depuis plus de 30 ans.</p>"
+              }
+            }
+          ]
+        },
+        {
+          "elType": "column",
+          "settings": { "_column_size": 33 },
+          "elements": [
+            {
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "Contact",
+                "header_size": "h4",
+                "title_color": "#FFFFFF",
+                "typography_font_size": { "size": 16, "unit": "px" },
+                "typography_font_weight": "600"
+              }
+            },
+            {
+              "elType": "widget",
+              "widgetType": "icon-list",
+              "settings": {
+                "icon_list": [
+                  { "text": "13 bis Rue des Magnolias, 49130 LES PONTS DE CE", "selected_icon": { "value": "fas fa-map-marker-alt", "library": "fa-solid" } },
+                  { "text": "02 41 57 76 72", "selected_icon": { "value": "fas fa-phone", "library": "fa-solid" } },
+                  { "text": "agence49@rberton.com", "selected_icon": { "value": "fas fa-envelope", "library": "fa-solid" } }
+                ],
+                "icon_color": "#C41E1E",
+                "text_color": "rgba(255,255,255,0.7)"
+              }
+            }
+          ]
+        },
+        {
+          "elType": "column",
+          "settings": { "_column_size": 33 },
+          "elements": [
+            {
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "Navigation",
+                "header_size": "h4",
+                "title_color": "#FFFFFF",
+                "typography_font_size": { "size": 16, "unit": "px" },
+                "typography_font_weight": "600"
+              }
+            },
+            {
+              "elType": "widget",
+              "widgetType": "icon-list",
+              "settings": {
+                "icon_list": [
+                  { "text": "Accueil", "link": { "url": "#accueil" } },
+                  { "text": "Nos services", "link": { "url": "#services" } },
+                  { "text": "Nos formules", "link": { "url": "#formules" } },
+                  { "text": "Self-stockage", "link": { "url": "#self-stockage" } },
+                  { "text": "Garde-meuble", "link": { "url": "#garde-meuble" } },
+                  { "text": "Contact", "link": { "url": "#devis" } }
+                ],
+                "text_color": "rgba(255,255,255,0.7)"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

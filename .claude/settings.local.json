@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm create:*)",
+      "Bash(cd C:/Projets/wordpress_migration && npm run build 2>&1 | tail -10)"
+    ]
+  }
+}
